@@ -7,6 +7,8 @@ const config: PostgresDataSourceOptions = {
   username: 'postgres',
   password: 'password',
   database: 'blog',
+  entities: [__dirname + '/**/*.entity{.ts,.js}'],
+  synchronize: true, // Only used in development, set to false in production
 };
 
 export default config;
